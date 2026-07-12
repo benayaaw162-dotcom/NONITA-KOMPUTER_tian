@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nonita Komputer</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f4f7fb;
+    color:#333;
+}
+
+header{
+    background:#0d6efd;
+    color:white;
+    padding:20px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    position:sticky;
+    top:0;
+}
+
+header h1{
+    font-size:30px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+    font-weight:bold;
+}
+
+.hero{
+    background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),
+    url("https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1400&q=80");
+    background-size:cover;
+    background-position:center;
+    color:white;
+    text-align:center;
+    padding:100px 20px;
+}
+
+.hero h2{
+    font-size:45px;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:20px;
+    margin-bottom:30px;
+}
+
+.btn{
+    background:#ffc107;
+    color:black;
+    padding:14px 28px;
+    text-decoration:none;
+    border-radius:8px;
+    font-weight:bold;
+}
+
+section{
+    padding:60px 8%;
+}
+
+.judul{
+    text-align:center;
+    margin-bottom:40px;
+    color:#0d6efd;
+    font-size:35px;
+}
+
+.card-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    border-radius:10px;
+    padding:25px;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+    text-align:center;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card h3{
+    margin:15px 0;
+    color:#0d6efd;
+}
+
+.card p{
+    line-height:1.7;
+}
+
+.kontak{
+    background:#0d6efd;
+    color:white;
+    text-align:center;
+}
+
+.kontak h2{
+    margin-bottom:20px;
+}
+
+.kontak p{
+    margin:10px 0;
+    font-size:18px;
+}
+
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+</style>
+
+</head>
+<body>
+
+<header>
+<h1>💻 Nonita Komputer</h1>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#layanan">Layanan</a>
+<a href="#produk">Produk</a>
+<a href="#kontak">Kontak</a>
+</nav>
+
+</header>
+
+<section class="hero" id="home">
+
+<h2>Nonita Komputer</h2>
+
+<p>Pusat Penjualan Aksesoris Komputer & Jasa Instalasi Windows</p>
+
+<a class="btn" href="https://wa.me/6285894133294" target="_blank">
+Hubungi Sekarang
+</a>
+
+</section>
+
+<section id="layanan">
+
+<h2 class="judul">Layanan Kami</h2>
+
+<div class="card-container">
+
+<div class="card">
+<h3>💻 Instalasi Windows</h3>
+<p>
+Instalasi Windows 10 & Windows 11, driver lengkap, Microsoft Office,
+aktivasi, serta optimasi komputer agar lebih cepat.
+</p>
+</div>
+
+<div class="card">
+<h3>🛠 Service Komputer</h3>
+<p>
+Perbaikan software, install ulang, pembersihan virus,
+backup data, dan konsultasi komputer.
+</p>
+</div>
+
+<div class="card">
+<h3>⚡ Upgrade Komputer</h3>
+<p>
+Upgrade RAM, SSD, HDD, dan komponen komputer agar performa lebih maksimal.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="produk">
+
+<h2 class="judul">Produk Aksesoris</h2>
+
+<div class="card-container">
+
+<div class="card">
+<h3>⌨ Keyboard</h3>
+<p>Keyboard Gaming & Office berkualitas.</p>
+</div>
+
+<div class="card">
+<h3>🖱 Mouse</h3>
+<p>Mouse Wireless & Gaming.</p>
+</div>
+
+<div class="card">
+<h3>🎧 Headset</h3>
+<p>Headset Gaming dengan suara jernih.</p>
+</div>
+
+<div class="card">
+<h3>💾 Flashdisk & SSD</h3>
+<p>Penyimpanan data dengan kecepatan tinggi.</p>
+</div>
+
+<div class="card">
+<h3>🔌 Kabel & Adapter</h3>
+<p>HDMI, VGA, LAN, USB Hub, dan berbagai aksesoris lainnya.</p>
+</div>
+
+<div class="card">
+<h3>🖥 Monitor & Aksesoris</h3>
+<p>Monitor, Cooling Pad, Speaker, Webcam, dan lainnya.</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="kontak" id="kontak">
+
+<h2>Hubungi Kami</h2>
+
+<p><b>WhatsApp:</b> 085894133294</p>
+
+<p><b>Instagram:</b> @nonita_komputer</p>
+
+<p><b>Email:</b> nonitakomputer575@gmail.com</p>
+
+<br>
+
+<a class="btn" href="https://wa.me/6285894133294" target="_blank">
+Chat via WhatsApp
+</a>
+
+</section>
+
+<footer>
+
+<p>© 2026 Nonita Komputer | Penjualan Aksesoris Komputer & Instalasi Windows</p>
+
+</footer>
+
+</body>
+</html>
